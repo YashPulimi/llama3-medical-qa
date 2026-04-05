@@ -1,0 +1,9 @@
+unsloth
+trl
+datasets
+wandb
+gradio
+scikit-learn
+torch
+transformers
+huggingface_hub
